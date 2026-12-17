@@ -1,0 +1,12 @@
+[colors]
+background=0b0d14e6
+text=d8dce8ff
+prompt=adc6ffff
+placeholder=565f7aff
+input=ffffffff
+match=f4aeffff
+selection=adc6ff28
+selection-text=ffffffff
+selection-match=f4aeffff
+counter=64748bff
+border=adc6ff88
